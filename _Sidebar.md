@@ -5,7 +5,7 @@
 - [Incubators](https://github.com/Provismet/DaycarePlus/wiki/Incubators)
 - [Breeding](https://github.com/Provismet/DaycarePlus/wiki/Breeding)  
 
-## API  
+## Developer API  
 ### Mod
 - [Events](https://github.com/Provismet/DaycarePlus/wiki/Events)  
 - [Egg Provider](https://github.com/Provismet/DaycarePlus/wiki/Egg-Provider)
