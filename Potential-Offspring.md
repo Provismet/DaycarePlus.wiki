@@ -5,3 +5,25 @@ Describes a possible child from a breeding pair. Used to describe non-standard b
 | :---- | :--- | :------ | :---------- |
 | weight | Integer | `1` | The weight of this offspring. If a Breeding Rule has multiple possible offspring, higher weighted offspring are more likely to be chosen. |
 | pokemon | [PokemonSupplier](https://github.com/Provismet/LilyCobble/wiki/Pokemon-Supplier) | | The data of the offspring to create. |
+
+## Examples
+This is the Indeedee offspring list using Potential Offspring to account for it using different forms for its genders.
+
+```json
+{
+  "offspring": [
+    {
+      "pokemon": {
+        "gender": "MALE",
+        "species": "indeedee"
+      }
+    },
+    {
+      "pokemon": {
+        "gender": "FEMALE",
+        "species": "indeedee"
+      }
+    }
+  ]
+}
+```
