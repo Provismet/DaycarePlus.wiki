@@ -5,7 +5,9 @@ All Daycare+ events can be found as constants in the [`DaycarePlusEvents`](https
 Called immediately before a daycare creates a Pokemon Egg item. This event passes the Pokemon Properties objects onto listeners so it may be edited before the egg is produced.
 
 ## `POST_EGG_PRODUCED`
-Called immediately after the ItemStack object for a Pokemon egg is created, this includes both daycares and the Daycare+ give command. This event passes the ItemStack onto listeners so it may be edited before being added to the daycare's inventory.
+Called immediately after the ItemStack object for a Pokemon egg is created, this includes both daycares and the Daycare+ give command. Called every time Pokemon egg data is converted into item form (such as the incubator GUI).
+
+This event passes the ItemStack onto listeners so it may be edited before being added to the daycare's inventory.
 
 ## `EGG_PROPERTIES_CREATED`
 Called when collapsing a potential Pokemon property into a standard Cobblemon one, after the data from the potential properties has been applied to the real properties.
