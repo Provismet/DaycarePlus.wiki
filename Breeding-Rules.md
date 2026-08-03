@@ -19,3 +19,6 @@ If multiple offspring are described by a Rule, then one is selected at random us
 
 ## Examples
 Daycare+ contains dozens of Breeding Rules to match the vanilla rules of Pokemon breeding. You can find the internal datapack [here](https://github.com/Provismet/DaycarePlus/tree/master/src/main/generated/data/cobblemon/daycareplus/breeding_rules).
+
+## Developer API
+Datagen is provided for Breeding Rules, see the [BreedingRuleGenerator](https://github.com/Provismet/DaycarePlus/blob/master/src/client/java/com/provismet/cobblemon/daycareplus/datagen/BreedingRuleGenerator.java) as an example. Generators from sidemods should extend the `BreedingRuleProvider` class and are encouraged to use the `BreedingRules` builders.
