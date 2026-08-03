@@ -1,13 +1,9 @@
 [Home](https://github.com/Provismet/DaycarePlus/wiki)  
 [FAQ](https://github.com/Provismet/DaycarePlus/wiki/FAQ)
 
----
-
 ## Player Guide
 [Incubators](https://github.com/Provismet/DaycarePlus/wiki/Incubators)  
 [Breeding](https://github.com/Provismet/DaycarePlus/wiki/Breeding)  
-
----
 
 ## API  
 ### Mod
