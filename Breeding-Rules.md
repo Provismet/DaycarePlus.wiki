@@ -9,7 +9,7 @@ For example, Pikachu has the id of `cobblemon:pikachu`. Creating breeding rules 
 `data/cobblemon/daycareplus/breeding_rules/pikachu.json`
 
 # Rules Collection
-The top-level object is a JSON array, not a JSON object. It is a list of Rule objects and not a series of key-value pairs.
+Unlike typical datapack files, the top-level object is a JSON array, not a JSON object. Each item in the array is a JSON object describing a different Rule.
 
 It exists in the form of:
 ```json
