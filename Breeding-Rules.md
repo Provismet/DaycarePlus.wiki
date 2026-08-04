@@ -43,7 +43,7 @@ If multiple offspring are described by a Rule, then one is selected at random us
 Daycare+ contains dozens of Breeding Rules to match the vanilla rules of Pokemon breeding. You can find the internal datapack [here](https://github.com/Provismet/DaycarePlus/tree/master/src/main/generated/data/cobblemon/daycareplus/breeding_rules).
 
 ### Pikachu
-If either parent is a Pikachu hold a Light Ball, then the offspring is a Pichu that knows Volt Tackle.
+If either parent is a Pikachu holding a Light Ball, then the offspring is a Pichu that knows Volt Tackle.
 ```json
 [
   {
