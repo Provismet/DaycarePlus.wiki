@@ -124,4 +124,4 @@ Goomy does not have a Hisuian form, so Hisuian Goodra should produce Hisui-Biase
 ```
 
 # Developer API
-Datagen is provided for Breeding Rules, see the [BreedingRuleGenerator](https://github.com/Provismet/DaycarePlus/blob/master/src/client/java/com/provismet/cobblemon/daycareplus/datagen/BreedingRuleGenerator.java) as an example. Generators from sidemods should extend the `BreedingRuleProvider` class and are encouraged to use the `BreedingRules` builders.
+Datagen is provided for Breeding Rules, see the [`BreedingRuleGenerator`](https://github.com/Provismet/DaycarePlus/blob/master/src/client/java/com/provismet/cobblemon/daycareplus/datagen/BreedingRuleGenerator.java) as an example. Generators from sidemods should extend the `BreedingRuleProvider` class and are encouraged to use the `BreedingRules` builders.
