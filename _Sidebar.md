@@ -1,5 +1,7 @@
-[Home](https://github.com/Provismet/DaycarePlus/wiki)  
-[FAQ](https://github.com/Provismet/DaycarePlus/wiki/FAQ)
+## General
+- [Home](https://github.com/Provismet/DaycarePlus/wiki)  
+- [FAQ](https://github.com/Provismet/DaycarePlus/wiki/FAQ)
+- [Server Setup](https://github.com/Provismet/DaycarePlus/wiki/Server-Setup)
 
 ## Player Guide
 - [Incubators](https://github.com/Provismet/DaycarePlus/wiki/Incubators)
