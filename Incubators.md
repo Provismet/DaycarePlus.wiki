@@ -1,6 +1,8 @@
 # Gameplay
 Incubators are items used to incubate and hatch eggs. Each incubator has a capacity and a hatch rate; the capacity determines how many eggs the incubator can store and the hatch rate is how many eggs the incubator can process at once.
 
+Eggs hatch over time, not steps, and the progress is visible via the egg's durability bar.
+
 ## Storage
 Incubators act similarly to Ender Chests, each incubator is connected to a named storage and will process eggs from that storage. All default incubators, except gold, connect to a storage called `"main"`. The Gold Incubator instead connects to a separate storage called `"gold"`. This means that if you put eggs inside a Copper Incubator, you will still see them inside an Iron Incubator but not a Gold Incubator.
 
