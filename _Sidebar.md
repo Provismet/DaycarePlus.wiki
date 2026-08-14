@@ -3,7 +3,7 @@
 - [FAQ](https://github.com/Provismet/DaycarePlus/wiki/FAQ)
 - [Server Setup](https://github.com/Provismet/DaycarePlus/wiki/Server-Setup)
 
-## Player Guide
+## Guide
 - [Incubators](https://github.com/Provismet/DaycarePlus/wiki/Incubators)
 - [Breeding](https://github.com/Provismet/DaycarePlus/wiki/Breeding)  
 
