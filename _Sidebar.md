@@ -9,6 +9,7 @@
 
 ## Developer API  
 ### Mod
+- [Setup](https://github.com/Provismet/DaycarePlus/wiki/Developer-Setup)  
 - [Events](https://github.com/Provismet/DaycarePlus/wiki/Events)  
 - [Egg Provider](https://github.com/Provismet/DaycarePlus/wiki/Egg-Provider)
 
