@@ -10,11 +10,11 @@ Daycare+ has an egg conversion feature built into the incubators. Depending on h
 ## Why use this mod over Cobbreeding or BetterBreeding?
 _Daycare+ quite literally only exists because BetterBreeding was not good enough._ It is closed-sourced, not very customisable, and heavily encourages you to be AFK 24/7 just to maintain egg production (especially on servers with an economy); it also has (or had at the time, but I don't believe these were ever fixed) hilarious game-breaking bugs which invalidate your config.
 
-When compared to Cobbreeding, Daycare+ is better for servers because it is not required on the client. Many Cobblemon servers try to stay compatible with the official Cobblemon modpack. Daycare+'s anti-AFK features also let it beat Cobbreeding's method by allowing the player to still explore the world and do other activities without the opportunity cost of missing eggs.
+When compared to Cobbreeding, Daycare+ is better for servers because it is not required on the client; many Cobblemon servers prefer this style as they try to stay compatible with the official Cobblemon modpack. Daycare+'s anti-AFK features also let it beat Cobbreeding's method by allowing the player to still explore the world and do other activities without the opportunity cost of missing eggs.
 
 Daycare+ is also the only breeding mod to have an extremely extensive Breeding Rule system. Other mods don't have the ability to allow full customisation of breeding in the same way that Daycare+ does and will often break when dealing with some fakemon. Notably they will often break when attempting to breed fakemon that evolve from custom forms of otherwise vanilla Pokemon (like how Overqwil evolves from Hisuian Qwilfish).
 
-Daycare+ can also convert eggs from these other mods into Daycare+ eggs, you just need to write a simple mixin to achieve this.
+Daycare+ can also convert eggs from these other mods into Daycare+ eggs, making it not too difficult to transition to this mod. The conversion does not natively support eggs from these mods, but you just need to write a simple mixin to achieve this.
 
 ## What is meant by the commercial license? Can I use the mod on my server?
 The mod is free for any individual or server to use, even servers that make money or act as a business.
