@@ -36,3 +36,5 @@ The config is split into several sections:
 This file controls the values for the incubator types. The built-in incubators must all be present, however you may also use these as a template to create additional incubator types and append these to the config.
 
 After adding a custom incubator to the config, it may be created in-game by modifying the data components of a built-in incubator item.
+
+[View the incubators page for more information.](https://github.com/Provismet/DaycarePlus/wiki/Incubators#administration)
