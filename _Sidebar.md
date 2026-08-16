@@ -6,6 +6,7 @@
 ## Guide
 - [Incubators](https://github.com/Provismet/DaycarePlus/wiki/Incubators)
 - [Breeding](https://github.com/Provismet/DaycarePlus/wiki/Breeding)  
+- [Boosters](https://github.com/Provismet/DaycarePlus/wiki/Boosters)  
 
 ## Developer API  
 ### Mod
