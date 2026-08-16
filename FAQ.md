@@ -30,6 +30,9 @@ Purchasing a commercial license grants the right to sell items from the mod or o
 
 If you're unsure just ask, but the rule of thumb is simple: if you want to profit off of it, then I also get to profit off of it.
 
+## How do I purchase a commercial license?
+The price of a commercial license is £100, contact me on Discord or Twitter if you would like to purchase one.
+
 ## Can I request a feature?
 Yes, but be aware that any requested feature is not guaranteed to be added. If I think your idea is really good and suits the mod, then I'll work to add it for the next release. Some features I might be more unsure about, so that will come down to whether or not there is enough demand (if a handful of servers/players all want the same thing, then I'm more inclined to make the feature they need).
 
