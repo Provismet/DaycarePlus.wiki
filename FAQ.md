@@ -1,5 +1,5 @@
 ## Will you still maintain this mod after Cobblemon introduces their own official breeding?
-Most likely yes. I don't know what Cobblemon plans to do with their breeding system, but given their track record with other features, it likely won't have the same level of customisability as Daycare+.
+Most likely yes. I don't know what Cobblemon plans to do with their breeding system, but given how Cobblemon currently functions and what features it does/doesn't provide, it likely won't have the same level of customisability as Daycare+.
 
 I will make the decision when the time comes, but I will most likely choose one of the following:
 - Integrate with the official system, bringing the Breeding Rules and incubators into it.
